@@ -1,0 +1,49 @@
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: var(--wheat);
+  --surface: var(--white);
+  --text: var(--onyx);
+  --text-soft: rgba(10, 23, 29, 0.65);
+  --accent: var(--nectarine);
+  --accent-text: var(--onyx);
+  --secondary: var(--oceanic);
+  --secondary-text: var(--wheat);
+  --border: rgba(10, 23, 29, 0.12);
+  --shadow: rgba(10, 23, 29, 0.1);
+
+  /* Semantic status colors (not brand colors) */
+  --ok: #17673a;
+  --ok-bg: #e3f3e9;
+  --warn: #7a4b00;
+  --warn-bg: #fdecc8;
+  --danger: #a31f1f;
+  --danger-bg: #fbe3e3;
+  --info: #1d4e89;
+  --info-bg: #e2edf9;
+  --neutral-bg: rgba(10, 23, 29, 0.06);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: var(--onyx);
+  --surface: rgb(18, 36, 44);
+  --text: var(--wheat);
+  --text-soft: rgba(255, 246, 233, 0.65);
+  --accent: var(--nectarine);
+  --accent-text: var(--onyx);
+  --secondary: var(--oceanic);
+  --secondary-text: var(--wheat);
+  --border: rgba(255, 246, 233, 0.12);
+  --shadow: rgba(0, 0, 0, 0.45);
+
+  --ok: #7fd9a0;
+  --ok-bg: rgba(127, 217, 160, 0.14);
+  --warn: #f4cd76;
+  --warn-bg: rgba(244, 205, 118, 0.14);
+  --danger: #ff9f9f;
+  --danger-bg: rgba(255, 159, 159, 0.14);
+  --info: #9cc4f5;
+  --info-bg: rgba(156, 196, 245, 0.14);
+  --neutral-bg: rgba(255, 246, 233, 0.08);
+}

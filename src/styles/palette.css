@@ -1,0 +1,8 @@
+/* Base brand palette. All components use the tokens in tokens.css, never these directly. */
+:root {
+  --onyx: rgb(10, 23, 29);
+  --wheat: rgb(255, 246, 233);
+  --oceanic: rgb(0, 63, 71);
+  --nectarine: rgb(255, 189, 118);
+  --white: rgb(255, 255, 255);
+}
